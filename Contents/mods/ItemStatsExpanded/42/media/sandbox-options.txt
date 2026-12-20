@@ -1,0 +1,92 @@
+VERSION = 1,
+
+option ItemStatsExpanded.EnableMelee = {
+	type = boolean,
+	default = true,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_EnableMelee,
+}
+
+option ItemStatsExpanded.MeleeOffset = {
+	type = integer,
+	default = 0,
+	min = -10,
+	max = 10,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_MeleeOffset,
+}
+
+option ItemStatsExpanded.EnableFirearm = {
+	type = boolean,
+	default = true,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_EnableFirearm,
+}
+
+option ItemStatsExpanded.FirearmOffset = {
+	type = integer,
+	default = 0,
+	min = -10,
+	max = 10,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_FirearmOffset,
+}
+
+option ItemStatsExpanded.EnableFood = {
+	type = boolean,
+	default = true,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_EnableFood,
+}
+
+option ItemStatsExpanded.FoodOffset = {
+	type = integer,
+	default = 0,
+	min = -10,
+	max = 10,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_FoodOffset,
+}
+
+option ItemStatsExpanded.EnableVanillaNumbers = {
+	type = boolean,
+	default = true,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_EnableVanillaNumbers,
+}
+
+option ItemStatsExpanded.GlobalOffset = {
+	type = integer,
+	default = 0,
+	min = -10,
+	max = 10,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_GlobalOffset,
+}
+
+option ItemStatsExpanded.PoisonNaturalCooking = {
+	type = integer,
+	default = 5,
+	min = 0,
+	max = 11,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_PoisonNaturalCooking,
+}
+
+option ItemStatsExpanded.PoisonAddedCooking = {
+	type = integer,
+	default = 9,
+	min = 0,
+	max = 11,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_PoisonAddedCooking,
+}
+
+option ItemStatsExpanded.PoisonHerbalForaging = {
+	type = integer,
+	default = 5,
+	min = 0,
+	max = 11,
+	page = ItemStatsExpanded,
+	translation = ItemStatsExpanded_PoisonHerbalForaging,
+}
