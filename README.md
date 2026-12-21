@@ -7,6 +7,8 @@ Project Zomboid (Build 42) mod. Item tooltips show stats the game keeps hidden, 
 alike. What you see depends on what your character knows: skills, traits, and recipes unlock each stat, and higher
 skill makes it more precise.
 
+The original spec, with notes on what changed since, is in [docs/SPEC.md](docs/SPEC.md).
+
 ## Principles
 
 - **Earned information.** Each stat needs a skill level (or a trait, recipe, or readable label). A weapon's stats use
