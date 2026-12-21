@@ -2,7 +2,8 @@
 
 Why Item Stats Expanded is the way it is: the reason, what was rejected, and who decided. What the mod does is in the
 README. Decisions that apply to every Fungusfriend mod (licensing, layout, testing) are in
-[pz-tools `DECISIONS.md`](https://github.com/Fungusfriend/pz-tools/blob/main/DECISIONS.md).
+[pz-tools `DECISIONS.md`](https://github.com/Fungusfriend/pz-tools/blob/main/DECISIONS.md). The original spec is in
+[docs/SPEC.md](docs/SPEC.md).
 
 One entry per decision. Add new entries at the end. When a decision changes, add a new entry and mark the old one
 superseded rather than editing it. "By" is "Fungusfriend" for Fungusfriend's own instructions, and "Claude, accepted
