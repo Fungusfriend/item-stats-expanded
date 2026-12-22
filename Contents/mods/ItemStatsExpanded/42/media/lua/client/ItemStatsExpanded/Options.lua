@@ -79,11 +79,14 @@ end
 
 -- The options page never shows a combo box's tooltip (a vanilla bug), so the help for Units is a description line
 -- below it. Key binds and tick boxes do show theirs.
+-- Key binds are named with their text, not its translation key: the page finds the key bind to change by comparing the
+-- name given here with the translated label, so with a translation key, pressing a key is a Lua error and Clear does
+-- nothing (a vanilla bug, build 27379912). The page translates the name again, which leaves the text as it is.
 if PZAPI and PZAPI.ModOptions then
     local options = PZAPI.ModOptions:create(OPTIONS_ID, "UI_ItemStatsExpanded_Options")
-    opts.showKey = options:addKeyBind("ShowKey", "UI_ItemStatsExpanded_ShowKey", KEY_LSHIFT,
+    opts.showKey = options:addKeyBind("ShowKey", getText("UI_ItemStatsExpanded_ShowKey"), KEY_LSHIFT,
         "UI_ItemStatsExpanded_ShowKey_tooltip")
-    opts.hideBonusKey = options:addKeyBind("HideBonusKey", "UI_ItemStatsExpanded_HideBonusKey", KEY_LMENU,
+    opts.hideBonusKey = options:addKeyBind("HideBonusKey", getText("UI_ItemStatsExpanded_HideBonusKey"), KEY_LMENU,
         "UI_ItemStatsExpanded_HideBonusKey_tooltip")
     opts.units = options:addComboBox("Units", "UI_ItemStatsExpanded_Units")
     opts.units:addItem("UI_ItemStatsExpanded_Feet", UNITS_DEFAULT == UNITS_FEET)

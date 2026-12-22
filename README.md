@@ -166,7 +166,10 @@ The Workshop item changes only when a version is released. Each release is tagge
 
 See [TESTING.md](TESTING.md) for the in-game cases and results. Offline tests: `.\tests\run-tests.ps1` (needs LuaJIT):
 the formulas, precision, and formatting, food and poison rules, weapon rows, the vanilla layout port and bar geometry,
-the tooltip helpers, the mod options page, the translations, and `modversion=`.
+the tooltip helpers, the mod options page, the translations, and `modversion=`. The test that changes the keys on the
+game's own options page also needs the game's install folder, found through
+[pz-tools](https://github.com/Fungusfriend/pz-tools) next to this repo or passed with `-GameDir`, and is skipped
+without it.
 
 ## Contributing
 
