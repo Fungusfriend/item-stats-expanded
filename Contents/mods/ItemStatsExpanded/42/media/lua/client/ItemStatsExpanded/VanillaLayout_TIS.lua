@@ -1,6 +1,6 @@
 -- NOT licensed under the GPL, unlike the rest of this mod. This file ports Java code from Project Zomboid
 -- (zombie.inventory.InventoryItem.DoTooltipEmbedded, HandWeapon.DoTooltip, Food.DoTooltip,
--- AttributeContainer.DoTooltip, WeaponPart.DoBatteryTooltip, ObjectTooltip.checkFont, ObjectTooltip$Layout.render and
+-- AttributeContainer.DoTooltip, WeaponPart.DoBatteryTooltip, ObjectTooltip.checkFont, ObjectTooltip$Layout.render, and
 -- ObjectTooltip$LayoutItem.calcSizes and render), which is Copyright (C) The Indie Stone. Lua port: 2026 Fungusfriend.
 --
 -- Additional permission under GNU GPL version 3 section 7: If you modify this mod, or any covered work, by

@@ -5,7 +5,7 @@
     "UI_ItemStatsExpanded_HideBonusKey": "Show stats without skill bonuses (hold)",
     "UI_ItemStatsExpanded_HideBonusKey_tooltip": "Hold this key to see the extra stats without your skill bonuses (the values in green). It shows the stats too, so you don't need to hold both keys.",
     "UI_ItemStatsExpanded_Units": "Distance units",
-    "UI_ItemStatsExpanded_Units_help": "Units for reach, range and noise. One floor tile counts as 1 meter.",
+    "UI_ItemStatsExpanded_Units_help": "Units for reach, range, and noise. One floor tile counts as 1 meter.",
     "UI_ItemStatsExpanded_Feet": "Feet",
     "UI_ItemStatsExpanded_Meters": "Meters",
     "UI_ItemStatsExpanded_AlwaysMelee": "Always show melee weapon stats",

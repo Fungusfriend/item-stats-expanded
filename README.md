@@ -165,7 +165,7 @@ The Workshop item changes only when a version is released. Each release is tagge
 ## Testing
 
 See [TESTING.md](TESTING.md) for the in-game cases and results. Offline tests: `.\tests\run-tests.ps1` (needs LuaJIT):
-the formulas, precision and formatting, food and poison rules, weapon rows, the vanilla layout port and bar geometry,
+the formulas, precision, and formatting, food and poison rules, weapon rows, the vanilla layout port and bar geometry,
 the tooltip helpers, the mod options page, the translations, and `modversion=`.
 
 ## Contributing

@@ -65,7 +65,7 @@ function ISE.cappedTier(tier, maxTier)
     return tier
 end
 
--- A round step near `raw`: 1, 2, 2.5 or 5 times a power of ten.
+-- A round step near `raw`: 1, 2, 2.5, or 5 times a power of ten.
 function ISE.niceStep(raw)
     if not raw or raw <= 0 then return 1 end
     -- math.log10 isn't certain to exist in the game's Lua (Kahlua), so divide natural logs.

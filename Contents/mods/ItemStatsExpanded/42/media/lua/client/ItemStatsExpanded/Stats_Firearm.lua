@@ -4,8 +4,8 @@
 --[[
     Firearm stats, known from Aiming (and the skills that craft the firearm, if any recipe makes one).
     Thresholds are { bar, coarse, fine, exact } (see Core.lua).
-    Accuracy, critical chance and range are shown at the best distance, standing still, with no moodles: the game
-    lowers them with distance, aiming time, movement, weather and moodles.
+    Accuracy, critical chance, and range are shown at the best distance, standing still, with no moodles: the game
+    lowers them with distance, aiming time, movement, weather, and moodles.
 ]]
 
 require "ItemStatsExpanded/Core"

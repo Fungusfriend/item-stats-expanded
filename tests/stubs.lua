@@ -52,7 +52,7 @@ return function(argv)
     CharacterTrait = { MARKSMAN = "MARKSMAN", ILLITERATE = "ILLITERATE" }
     ItemTag = {}
 
-    -- A player with perk levels { Name = level }, traits { TRAIT = true } and known recipes.
+    -- A player with perk levels { Name = level }, traits { TRAIT = true }, and known recipes.
     function T.player(levels, traits, recipes)
         return {
             getPerkLevel = function(self, perk) return levels[perk._id] or 0 end,

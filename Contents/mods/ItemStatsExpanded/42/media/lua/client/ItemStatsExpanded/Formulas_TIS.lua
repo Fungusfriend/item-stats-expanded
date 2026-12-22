@@ -1,6 +1,6 @@
 -- NOT licensed under the GPL, unlike the rest of this mod. This file ports Java code from Project Zomboid
 -- (zombie.CombatManager.getDamage and processMaintenanceCheck, IsoGameCharacter.calculateCombatSpeed, getHittingMod,
--- getWeaponLevel and getMaintenanceMod, IsoPlayer.calculateCritChance, HandWeapon.getDamageMod and getMaxRange,
+-- getWeaponLevel, and getMaintenanceMod, IsoPlayer.calculateCritChance, HandWeapon.getDamageMod and getMaxRange,
 -- InventoryItem.damageCheck and headConditionCheck, CombatManager.calculateHitChanceData, Food.getFoodRotSpeed),
 -- which is Copyright (C) The Indie Stone. Lua port: 2026 Fungusfriend.
 --
@@ -10,7 +10,7 @@
 
 --[[
     Checked against build 27379912. Only the parts a tooltip can show are ported: what depends on the target,
-    the distance, moodles, injuries, weather or a random roll is left out, and each function says what it assumes.
+    the distance, moodles, injuries, weather, or a random roll is left out, and each function says what it assumes.
     The weapon is assumed to be held the way it's meant to be (a two-handed weapon in both hands).
 ]]
 
@@ -65,7 +65,7 @@ function F.hittingMod(strength)
     return 0.75
 end
 
--- HandWeapon.getDamageMod: Long Blunt, Axe and Spear weapons do x1.1 damage at levels 3-6 and x1.2 at 7+.
+-- HandWeapon.getDamageMod: Long Blunt, Axe, and Spear weapons do x1.1 damage at levels 3-6 and x1.2 at 7+.
 function F.damageMod(cats, level)
     local checks = { { "BLUNT", "Blunt" }, { "AXE", "Axe" }, { "SPEAR", "Spear" } }
     for _, c in ipairs(checks) do
@@ -133,7 +133,7 @@ end
 
 --[[
     IsoPlayer.calculateCritChance, firearm: the weapon's chance + AimingPerkCritModifier x Aiming, +10 with
-    Marksman. The distance, aiming time, moodle, weather and movement terms are left out, so this is the chance at
+    Marksman. The distance, aiming time, moodle, weather, and movement terms are left out, so this is the chance at
     the best distance while standing still. Not clamped by the game.
 ]]
 function F.firearmCritChance(baseChance, critPerAiming, aiming, marksman)
