@@ -12,7 +12,8 @@ local ISE = ItemStatsExpanded
 local TIER = ISE.TIER
 local K = ISE.Knowledge
 
-K._setCraftPerks({ ["Base.BaseballBat"] = { "Carving" }, ["Base.StoneMace"] = { "Masonry", "FlintKnapping" } })
+K._setCraftPerks({ ["Base.BaseballBat"] = { "Carving" }, ["Base.StoneMace"] = { "Masonry" },
+    ["Test.TwoSkillClub"] = { "Carving", "Masonry" } })
 K._set("melee", {})
 K._set("firearm", {})
 
@@ -72,8 +73,18 @@ SandboxVars.ItemStatsExpanded = {}
 
 local mace = weapon({ FullType = "Base.StoneMace", Perk = Perks.SmallBlunt, SwingAnim = "Bat", isTwoHandWeapon = false },
     { SMALL_BLUNT = true })
-local _, kMace = rowsFor(mace, { FlintKnapping = 4 })
-check("Knapping counts for a stone mace", kMace.use == 4)
+local _, kMace = rowsFor(mace, { Masonry = 4 })
+check("Masonry counts for a stone mace", kMace.use == 4)
+_, kMace = rowsFor(mace, { FlintKnapping = 4 })
+check("Knapping doesn't count for a stone mace", kMace.use == 0)
+-- A made-up item whose recipe uses two skills.
+local club = weapon({ FullType = "Test.TwoSkillClub" }, { BLUNT = true })
+local _, kClub = rowsFor(club, { Carving = 4 })
+check("two crafting skills: the first one alone counts", kClub.use == 4)
+_, kClub = rowsFor(club, { Masonry = 4 })
+check("two crafting skills: the second one alone counts", kClub.use == 4)
+_, kClub = rowsFor(club, { Carving = 2, Masonry = 5 })
+check("two crafting skills: the higher one counts", kClub.use == 5)
 r = rowsFor(mace, { SmallBlunt = 2 })
 check("one-handed swing named", r.animation and r.animation.text == "UI_ItemStatsExpanded_Anim_OneHandSwing")
 
