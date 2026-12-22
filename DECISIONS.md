@@ -105,3 +105,16 @@ text, so an emoji or added word would break links to the entry.
   couldn't see the help. It does show the others.
 - **Rejected:** None recorded.
 - **By:** Fungusfriend
+
+### Key binds are named with translated text
+
+- **Date:** 2026-12-22
+- **Decision:** The two key binds are registered with `getText(...)` of their name, not the translation key like the
+  other options.
+- **Reason:** With a translation key as the name, the key can't be changed: pressing one is a Lua error, and Clear does
+  nothing (a vanilla bug, `MainOptions.keyPressHandler` in build 27379912, reproduced offline with the game's own Lua).
+  The game loads translations before it runs mod Lua, the page leaves translated text as it is, and `ModOptions.ini`
+  stores the option's id, not its name, so saved keys carry over. The cost is one "Missing translation" line per key in
+  the console of a debug session.
+- **Rejected:** Changing the buttons' internal name after the page is built, which needs a hook into the options screen.
+- **By:** Claude, accepted by Fungusfriend

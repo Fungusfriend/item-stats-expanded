@@ -7,6 +7,7 @@ local T = dofile(((arg[0]:gsub("\\", "/"):match("^(.*)/[^/]+$")) or ".") .. "/st
 local check = T.check
 
 getKeyName = function(k) return "key " .. tostring(k) end
+getText = function(key) return "text of " .. key end
 
 -- PZAPI.ModOptions stub: options keep their saved values. page lists what the options page shows, in order.
 local saved, page, resetButton = {}, {}, nil
@@ -18,8 +19,9 @@ function PZAPI.ModOptions:create()
         page[#page + 1] = id
         return option
     end
-    function o:addKeyBind(id, _, key, tooltip)
-        return add(id, { key = key, defaultkey = key, tooltip = tooltip, getValue = function(self) return self.key end })
+    function o:addKeyBind(id, name, key, tooltip)
+        return add(id, { name = name, key = key, defaultkey = key, tooltip = tooltip,
+            getValue = function(self) return self.key end })
     end
     function o:addComboBox(id, _, tooltip)
         local option = { selected = 1, items = {}, tooltip = tooltip }
@@ -52,6 +54,9 @@ check("page: help right under Units, reset button last", table.concat(page, ",")
 check("Units: no tooltip, which the game never shows", saved.Units.tooltip == nil)
 check("key binds and tick boxes keep their tooltips", saved.ShowKey.tooltip ~= nil and saved.HideBonusKey.tooltip ~= nil
     and saved.AlwaysMelee.tooltip ~= nil)
+check("key binds are named with their text: the page can't change one named with a translation key",
+    saved.ShowKey.name == "text of UI_ItemStatsExpanded_ShowKey"
+    and saved.HideBonusKey.name == "text of UI_ItemStatsExpanded_HideBonusKey")
 check("reset button has a tooltip", resetButton.tooltip == "UI_ItemStatsExpanded_ResetDefaults_tooltip")
 check("defaults: feet, nothing always shown", O.units() == "ft" and not O.sectionVisible("Melee"))
 

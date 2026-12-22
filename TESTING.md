@@ -1,8 +1,9 @@
 # Testing Item Stats Expanded
 
 Not tested in game yet. Offline tests (`.\tests\run-tests.ps1`) cover the formulas, precision tiers, food and poison
-rules, the vanilla layout port, bar geometry, and the mod options page with the game stubbed; they can't show that the
-game returns what the stubs return, or that the overlay lines up on screen. The cases below do.
+rules, the vanilla layout port, bar geometry, and the mod options page with the game stubbed. Changing the two keys
+runs on the game's own options page code, read from the install. They can't show that the game returns what the stubs
+return, or that the overlay lines up on screen. The cases below do.
 
 ## Setup
 
@@ -24,7 +25,7 @@ game returns what the stubs return, or that the overlay lines up on screen. The 
 
 | # | Case | Last run |
 |---|---|---|
-| 1 | **No errors.** Load a save, hover items with and without Shift. No Lua errors in `console.txt`; search for `ItemStatsExpanded`, `ERROR`, and `tried to call nil`. | |
+| 1 | **No errors.** Load a save, hover items with and without Shift. No Lua errors in `console.txt`; search for `ItemStatsExpanded`, `ERROR`, and `tried to call nil`. In a debug session, `Missing translation "Show item stats (hold)"` and `Missing translation "Show stats without skill bonuses (hold)"` are expected, once each: the options page translates the two keys' names a second time. | |
 | 2 | **Nothing without the key.** Without Shift, every tooltip looks exactly as without the mod. | |
 | 3 | **Show key.** Holding Left Shift over a Baseball Bat adds the mod's rows below vanilla's, under a separator line. Releasing hides them. | |
 | 4 | **Skill gating.** With Long Blunt 0 and Carving 0, the bat shows only the always-known rows (category, slot). At Long Blunt 3, damage shows as a range; at 8, exact. Carving 8 with Long Blunt 0 shows the same as Long Blunt 8. | |
@@ -54,4 +55,5 @@ game returns what the stubs return, or that the overlay lines up on screen. The 
 | 28 | **Show Weapon Stats Plus, loaded after.** `Mods=ItemStatsExpanded;showweaponstatsplus4213`. Record what shows on the bat with Shift held. Expected: Item Stats Expanded's rows are missing, which is why the README puts it first. Food tooltips still get the rows. Repeat cases 27 and 28 with Show Weapon Stats (`showweaponstats`). | |
 | 29 | **Better Item Info and More Item Information.** For each of `EURY_ITEMINFO` and `MoreItemInformation`, try it before and after Item Stats Expanded, on the bat and on canned beans with Shift held. Record which orders show both mods' rows without overlap, and update the README's load order section and the Workshop page. | |
 | 30 | **Mod options page.** Options → Mods → Item Stats Expanded shows two key binds (Left Shift, Left Alt), Distance units (Feet) with its help text right below it, four Always show tick boxes (off), and Reset to defaults. The help text wraps and overlaps nothing. Hovering a key bind or a tick box shows its tooltip. | |
-| 31 | **Reset to defaults.** Change both keys, set Meters, turn on all four Always show options, and apply. Press Reset to defaults: every control goes back to its default, including the key names on the buttons, and Apply turns on. Leave without applying (answer No), then open Options again: the changed values are still there, keys included. Change an option of another mod or of the game and apply: the changed keys still work. Press Reset to defaults again and apply: Left Shift and Left Alt work right away, and the defaults are kept after a game restart. | |
+| 31 | **Reset to defaults.** Change both keys (case 32), set Meters, turn on all four Always show options, and apply. Press Reset to defaults: every control goes back to its default, including the key names on the buttons, and Apply turns on. Leave without applying (answer No), then open Options again: the changed values are still there, keys included. Change an option of another mod or of the game and apply: the changed keys still work. Press Reset to defaults again and apply: Left Shift and Left Alt work right away, and the defaults are kept after a game restart. | |
+| 32 | **Changing the keys.** In Options → Mods → Item Stats Expanded, click the button of Show item stats, then press K: the button shows K, Apply turns on, and there's no Lua error. Do the same for Show stats without skill bonuses with Y. Apply. Over the bat, K shows the stats, Y shows them without the green values, and Left Shift and Left Alt no longer do anything. Both keys are kept after a game restart. Then click a key's button and press Clear in the dialog: the button shows no key. Click it again and press Default: it shows the default key again. If the game says a key is already assigned (Left Shift and Left Alt are, to its own actions), choose Keep Both. | |
