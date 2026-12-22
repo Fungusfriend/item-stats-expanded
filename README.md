@@ -65,9 +65,12 @@ mod, changes the rows, the numbers stop instead of landing on the wrong bar.
 - **Show item stats (hold)**: Left Shift. The extra stats show only while it's held.
 - **Show stats without skill bonuses (hold)**: Left Alt. Shows the stats without the green bonus values. You don't
   need to hold Shift as well.
-- **Distance units**: Feet (default) or Meters. One floor tile counts as 1 meter.
+- **Distance units**: Feet (default) or Meters. One floor tile counts as 1 meter. The help is a line of text below it,
+  because the game never shows a combo box's tooltip.
 - **Always show melee weapon stats / firearm stats / food stats / numbers beside the game's own bars**: off by
   default. When on, that kind shows without holding a key.
+- **Reset to defaults**: a button that sets all of the options above back to their defaults on the page. Press Apply to
+  save them.
 
 ## Sandbox options (page "Item Stats Expanded")
 
@@ -163,7 +166,7 @@ The Workshop item changes only when a version is released. Each release is tagge
 
 See [TESTING.md](TESTING.md) for the in-game cases and results. Offline tests: `.\tests\run-tests.ps1` (needs LuaJIT):
 the formulas, precision and formatting, food and poison rules, weapon rows, the vanilla layout port and bar geometry,
-the tooltip helpers, the translations, and `modversion=`.
+the tooltip helpers, the mod options page, the translations, and `modversion=`.
 
 ## Contributing
 

@@ -23,6 +23,7 @@ description=[*][b]Show item stats (hold)[/b] (Options > Mods, per player, defaul
 description=[*][b]Show stats without skill bonuses (hold)[/b] (per player, default Left Alt).
 description=[*][b]Distance units[/b] (per player, default Feet; one tile counts as 1 meter).
 description=[*][b]Always show[/b] melee, firearm, or food stats, or the numbers on vanilla's bars, without holding a key (per player, default off).
+description=[*][b]Reset to defaults[/b]: a button that sets all of these per-player options back to their defaults.
 description=[*]Sandbox, page Item Stats Expanded: each kind on or off (default on), skill levels needed per kind and for all (default +0), Cooking level to tell poisonous food (5), Cooking level to spot added poison (9), Foraging level to tell poisonous wild plants (5).
 description=[/list]
 description=

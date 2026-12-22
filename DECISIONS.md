@@ -94,3 +94,14 @@ text, so an emoji or added word would break links to the entry.
 - **Reason:** No stat is known yet that should never be exact.
 - **Rejected:** Capping crit multiplier, crit chance, and knockback below exact.
 - **By:** Fungusfriend
+
+### Mod options: visible help text for Distance units, and one reset button
+
+- **Date:** 2026-12-22
+- **Decision:** The help for Distance units is always-visible text below it (`addDescription`) instead of a tooltip. Key
+  binds and tick boxes keep their tooltips. One "Reset to defaults" button sets all of the mod's options back to their
+  defaults on the page; the player still has to apply.
+- **Reason:** The game never shows a combo box's tooltip (a vanilla bug, read in the code of build 27379912), so players
+  couldn't see the help. It does show the others.
+- **Rejected:** None recorded.
+- **By:** Fungusfriend
