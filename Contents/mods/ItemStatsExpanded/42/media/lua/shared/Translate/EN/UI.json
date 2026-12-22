@@ -5,7 +5,7 @@
     "UI_ItemStatsExpanded_HideBonusKey": "Show stats without skill bonuses (hold)",
     "UI_ItemStatsExpanded_HideBonusKey_tooltip": "Hold this key to see the extra stats without your skill bonuses (the values in green). It shows the stats too, so you don't need to hold both keys.",
     "UI_ItemStatsExpanded_Units": "Distance units",
-    "UI_ItemStatsExpanded_Units_tooltip": "Units for reach, range and noise. One floor tile counts as 1 meter.",
+    "UI_ItemStatsExpanded_Units_help": "Units for reach, range and noise. One floor tile counts as 1 meter.",
     "UI_ItemStatsExpanded_Feet": "Feet",
     "UI_ItemStatsExpanded_Meters": "Meters",
     "UI_ItemStatsExpanded_AlwaysMelee": "Always show melee weapon stats",
@@ -13,6 +13,8 @@
     "UI_ItemStatsExpanded_AlwaysFood": "Always show food stats",
     "UI_ItemStatsExpanded_AlwaysVanillaNumbers": "Always show numbers beside the game's own bars",
     "UI_ItemStatsExpanded_Always_tooltip": "Show these without holding a key. Your skills still decide what you can see.",
+    "UI_ItemStatsExpanded_ResetDefaults": "Reset to defaults",
+    "UI_ItemStatsExpanded_ResetDefaults_tooltip": "Sets all of this mod's options above back to their defaults. Apply to save them.",
 
     "UI_ItemStatsExpanded_Unit_ft": "ft",
     "UI_ItemStatsExpanded_Unit_m": "m",

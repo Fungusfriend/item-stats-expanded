@@ -1,8 +1,8 @@
 # Testing Item Stats Expanded
 
 Not tested in game yet. Offline tests (`.\tests\run-tests.ps1`) cover the formulas, precision tiers, food and poison
-rules, the vanilla layout port, and bar geometry with the game stubbed; they can't show that the game returns what the
-stubs return, or that the overlay lines up on screen. The cases below do.
+rules, the vanilla layout port, bar geometry, and the mod options page with the game stubbed; they can't show that the
+game returns what the stubs return, or that the overlay lines up on screen. The cases below do.
 
 ## Setup
 
@@ -53,3 +53,5 @@ stubs return, or that the overlay lines up on screen. The cases below do.
 | 27 | **Show Weapon Stats Plus, loaded before.** Subscribe to Show Weapon Stats Plus [42.20] (`showweaponstatsplus4213`). `Mods=showweaponstatsplus4213;ItemStatsExpanded`. Hold Shift over the bat: its stats and Item Stats Expanded's rows both show, in one box, with nothing overlapping. If Item Stats Expanded's rows are missing, it doesn't size the box like vanilla: note it, and the README's load order section needs changing. | |
 | 28 | **Show Weapon Stats Plus, loaded after.** `Mods=ItemStatsExpanded;showweaponstatsplus4213`. Record what shows on the bat with Shift held. Expected: Item Stats Expanded's rows are missing, which is why the README puts it first. Food tooltips still get the rows. Repeat cases 27 and 28 with Show Weapon Stats (`showweaponstats`). | |
 | 29 | **Better Item Info and More Item Information.** For each of `EURY_ITEMINFO` and `MoreItemInformation`, try it before and after Item Stats Expanded, on the bat and on canned beans with Shift held. Record which orders show both mods' rows without overlap, and update the README's load order section and the Workshop page. | |
+| 30 | **Mod options page.** Options → Mods → Item Stats Expanded shows two key binds (Left Shift, Left Alt), Distance units (Feet) with its help text right below it, four Always show tick boxes (off), and Reset to defaults. The help text wraps and overlaps nothing. Hovering a key bind or a tick box shows its tooltip. | |
+| 31 | **Reset to defaults.** Change both keys, set Meters, turn on all four Always show options, and apply. Press Reset to defaults: every control goes back to its default, including the key names on the buttons, and Apply turns on. Leave without applying (answer No), then open Options again: the changed values are still there, keys included. Change an option of another mod or of the game and apply: the changed keys still work. Press Reset to defaults again and apply: Left Shift and Left Alt work right away, and the defaults are kept after a game restart. | |
