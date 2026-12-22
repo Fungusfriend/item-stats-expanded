@@ -25,7 +25,7 @@ do
     for k, v in f:read("*a"):gmatch('"([%w_]+)"%s*:%s*"(.-)"%s*,?%s*\n') do texts[k] = v end
     f:close()
 end
-getText = function(key) return texts[key] or key end
+getText = function(key, ...) return texts[key] or key end
 
 isDebugEnabled = function() return false end
 isTable = function(t) return type(t) == "table" end

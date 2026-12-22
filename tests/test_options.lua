@@ -7,12 +7,12 @@ local T = dofile(((arg[0]:gsub("\\", "/"):match("^(.*)/[^/]+$")) or ".") .. "/st
 local check = T.check
 
 getKeyName = function(k) return "key " .. tostring(k) end
-getText = function(key) return "text of " .. key end
+getText = function(key, ...) return "text of " .. key end
 
 -- PZAPI.ModOptions stub: options keep their saved values. page lists what the options page shows, in order.
-local saved, page, resetButton = {}, {}, nil
-PZAPI = { ModOptions = { load = function() end } }
-function PZAPI.ModOptions:create()
+local saved, page, resetButton = {}, {}, {}
+PZAPI = { ModOptions = { load = function(self) end } }
+function PZAPI.ModOptions:create(modOptionsID, name)
     local o = {}
     local function add(id, option)
         saved[id] = option
@@ -74,7 +74,7 @@ end
 local function buildPage()
     local gameOptions = { options = {}, changed = false }
     function gameOptions:add(entry) entry.gameOptions = self; self.options[#self.options + 1] = entry end
-    function gameOptions:onChange() self.changed = true end
+    function gameOptions:onChange(option) self.changed = true end
     for _, id in ipairs({ "ShowKey", "HideBonusKey" }) do
         saved[id].element = { keyCode = saved[id].key, defaultKeyCode = saved[id].defaultkey,
             btn = { title = getKeyName(saved[id].key), setTitle = function(self, title) self.title = title end } }

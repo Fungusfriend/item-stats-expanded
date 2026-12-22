@@ -403,6 +403,7 @@ end
 
 local previousRender = ISToolTipInv.render
 
+---@diagnostic disable-next-line: duplicate-set-field
 function ISToolTipInv:render()
     local ok, data = pcall(T.prepare, self)
     if not ok or not data then return previousRender(self) end
