@@ -126,7 +126,7 @@ end
 function F.critSkillPerk(cats)
     local perk = "Blunt"
     for _, cat in ipairs(F.CRIT_SKILL_ORDER) do
-        if cats[cat] then perk = perkFor(cat) end
+        if cats[cat] then perk = perkFor(cat) or perk end
     end
     return perk
 end

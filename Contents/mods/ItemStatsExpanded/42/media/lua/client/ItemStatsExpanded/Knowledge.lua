@@ -4,7 +4,7 @@
 --[[
     What the mod learns from the game's scripts once per session:
     - which skills craft each item (from craft recipes: their required skills and the skills they give XP in), so a
-      wooden bat's stats are known to a good carver, and a stone mace's to a knapper or mason;
+      wooden bat's stats are known to a good carver, and a stone mace's to a good mason;
     - each stat's lowest and highest value across the game's items, which sets where a bar sits.
     Both are built on the first tooltip that needs them, and include other mods' items.
 ]]
@@ -69,7 +69,7 @@ end
 -- Perk ids ("Carving", "Masonry", ...) of the recipes that make this item type, or an empty list.
 function K.craftPerks(fullType)
     if not craftPerks then buildCraftPerks() end
-    return craftPerks[fullType] or {}
+    return craftPerks and craftPerks[fullType] or {}
 end
 
 -- Registers how to collect a group's stats: accepts(scriptItem) picks the items, values(item) reads them.
