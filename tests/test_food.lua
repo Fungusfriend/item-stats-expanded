@@ -1,7 +1,7 @@
 -- Copyright (C) 2026 Fungusfriend
 -- SPDX-License-Identifier: GPL-3.0-or-later
 
--- Stats_Food.lua: poison reveal rules, time left, nutrition precision and rows. Run tests/run-tests.ps1.
+-- Stats_Food.lua: poison reveal rules, time left, nutrition precision, and rows. Run tests/run-tests.ps1.
 local T = dofile(((arg[0]:gsub("\\", "/"):match("^(.*)/[^/]+$")) or ".") .. "/stubs.lua")(arg)
 local check, near = T.check, T.near
 require "ItemStatsExpanded/Core"

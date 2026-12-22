@@ -9,7 +9,7 @@
     "Sandbox_ItemStatsExpanded_FirearmOffset": "Firearms: skill levels needed (+/-)",
     "Sandbox_ItemStatsExpanded_FirearmOffset_tooltip": "Added to every Aiming level the firearm stats need.",
     "Sandbox_ItemStatsExpanded_EnableFood": "Food stats",
-    "Sandbox_ItemStatsExpanded_EnableFood_tooltip": "Players can see freshness, nutrition guesses and poison, as far as their Cooking allows.",
+    "Sandbox_ItemStatsExpanded_EnableFood_tooltip": "Players can see freshness, nutrition guesses, and poison, as far as their Cooking allows.",
     "Sandbox_ItemStatsExpanded_FoodOffset": "Food: skill levels needed (+/-)",
     "Sandbox_ItemStatsExpanded_FoodOffset_tooltip": "Added to every Cooking level the food stats need. Doesn't change the poison levels below.",
     "Sandbox_ItemStatsExpanded_EnableVanillaNumbers": "Numbers beside the game's own bars",
