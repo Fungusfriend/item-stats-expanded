@@ -1,7 +1,7 @@
 # Item Stats Expanded: original spec
 
 This is the original spec for Item Stats Expanded, as written on December 19, 2026, when the repo was created.
-Decisions made since are in [DECISIONS.md](../DECISIONS.md), and footnotes mark the points that have changed since.
+Decisions made since are in [DECISIONS.md](../DECISIONS.md), and footnotes mark the points changed or added since.
 What the mod does now is in the [README](../README.md).
 
 ## Goal and principles
@@ -49,6 +49,7 @@ The goal of this mod is to expand item tooltips to show variables that are usefu
 - Nutrition: Calories, carbohydrates, proteins, and fats
   - The Nutritionist trait already shows these. Cooking skill provides a guess, with higher levels granting a more precise guess.
 - Whether a food is poisonous
+- Alcohol content of a drink, at a high Cooking skill: weak/strong, or a percentage[^6]
 
 **Agriculture stats:**[^4] Reveal these stats on seeds at an appropriate Agriculture skill or with the appropriate seed season knowledge:
 
@@ -136,3 +137,5 @@ The goal of this mod is to expand item tooltips to show variables that are usefu
 [^4]: Deferred: the first version covers melee weapons, firearms, and food. Agriculture, electronics, butchering, fishing, first aid, trapping, blacksmithing, and misc stats come later.
 
 [^5]: Changed: sandbox options are per category (on or off, and a skill-level offset), plus one offset for all categories and three poison levels. Per-stat thresholds stay in code.
+
+[^6]: Added December 24, 2026. Not in the mod yet.
